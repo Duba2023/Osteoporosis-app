@@ -9,4 +9,4 @@ xgboost
 shap
 lime
 scipy
-openai
+groq
