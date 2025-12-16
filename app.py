@@ -4,13 +4,14 @@ import numpy as np
 import joblib
 import os
 from groq import Groq
-from dotenv import load_dotenv
+#from dotenv import load_dotenv
 
 # ===============================
 # LOAD ENV VARIABLES
 # ===============================
-load_dotenv()
-api_key = os.getenv("GROQ_API_KEY")
+#load_dotenv()
+api_key = st.secrets.get("GROQ_API_KEY", None)
+
 
 # ===============================
 # PAGE CONFIG
